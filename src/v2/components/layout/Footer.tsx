@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { NAVY, TEAL } from "../../theme/tokens";
+import { NAVY } from "../../theme/tokens";
 import Logo from "./Logo";
 import SocialLinks from "./SocialLinks";
 import { PHONE_DISPLAY, LANDLINE_DISPLAY } from "../../constants/contact";
@@ -79,7 +79,6 @@ export default function Footer() {
           style={{ borderTop: "1px solid rgba(255,255,255,0.1)", color: "rgba(255,255,255,0.35)" }}
         >
           <p>&copy; {new Date().getFullYear()} All Occupation Service Ltd. All rights reserved.</p>
-          <span style={{ color: TEAL }}>Regulated care services in the UK</span>
         </div>
       </div>
     </footer>
